@@ -1,4 +1,0 @@
-Branches
-Modifications
-Configuration
-Installing
