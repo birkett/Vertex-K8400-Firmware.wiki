@@ -22,6 +22,8 @@ Each of the Velleman changes can be individually turned off. Open configuration.
 
 Comment out each line to turn off that feature.
 
+**IMPORTANT: If you use the Extruder rate fix, make sure you use the updated Repetier configurations from the RepetierConfigurations folder - or set manually your flow percentage to 100% (90% by default).**
+
 Next, make sure you have the correct EXTRUDERS value. configuration.h, around line 75:
 ```
 // This defines the number of extruders
